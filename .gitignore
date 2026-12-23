@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+environment/work/submission/
+
+# Binary assets are distributed via GitHub Release v0.1.0 (see fetch_assets.py
+# and provenance/release_manifest.json) and verified against provenance/asset_sha256.json.
+environment/assets/*.npz
+environment/assets/*/*.npz
+solution/baseline/*.npz
+tests/data/*/*.npz

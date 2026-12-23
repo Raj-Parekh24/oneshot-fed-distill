@@ -1,0 +1,56 @@
+{
+  "repository": "Raj-Parekh24/oneshot-fed-distill",
+  "release_tag": "v0.1.0",
+  "base_url": "https://github.com/Raj-Parekh24/oneshot-fed-distill/releases/download/v0.1.0",
+  "archives": {
+    "environment": {
+      "filename": "environment_assets.tar.gz",
+      "target_dir": "environment/assets",
+      "bytes": 546087120,
+      "sha256": "79be24a92d486a1ea1a1d926bc5d4a454312c84d785d85b94c2a740b25c9fde1",
+      "files": [
+        "environment/assets/cifar100/teacher_0_resnet18.npz",
+        "environment/assets/cifar100/teacher_1_resnet34.npz",
+        "environment/assets/cifar100/teacher_2_wrn16_2.npz",
+        "environment/assets/cifar100/teacher_3_vgg11_bn.npz",
+        "environment/assets/cifar100/teacher_4_vgg8_bn.npz",
+        "environment/assets/fed_isic2019/teacher_0_resnet50.npz",
+        "environment/assets/fed_isic2019/teacher_1_densenet121.npz",
+        "environment/assets/fed_isic2019/teacher_2_resnet34.npz",
+        "environment/assets/fed_isic2019/teacher_3_regnet_y_400mf.npz",
+        "environment/assets/fed_isic2019/teacher_4_resnet18.npz",
+        "environment/assets/fed_isic2019/teacher_5_shufflenet_v2_x1_0.npz",
+        "environment/assets/mobilenet_v2_backbone.npz",
+        "environment/assets/proxy/bloodmnist_train_00.npz",
+        "environment/assets/proxy/bloodmnist_train_01.npz"
+      ]
+    },
+    "solution": {
+      "filename": "solution_baseline.tar.gz",
+      "target_dir": "solution/baseline",
+      "bytes": 17322934,
+      "sha256": "0cf027c5b9c414762317cfaa20043f7730beeea9fa088818cabf7d873ee00d9a",
+      "files": [
+        "solution/baseline/cifar100.npz",
+        "solution/baseline/fed_isic2019.npz"
+      ]
+    },
+    "tests": {
+      "filename": "tests_data.tar.gz",
+      "target_dir": "tests/data",
+      "bytes": 374058600,
+      "sha256": "7f66096832c643046f5d13206a245e21ddebd1f3e977cc7d986d8b668d060239",
+      "files": [
+        "tests/data/cifar100/images_00.npz",
+        "tests/data/cifar100/labels.npz",
+        "tests/data/fed_isic2019/images_00.npz",
+        "tests/data/fed_isic2019/images_01.npz",
+        "tests/data/fed_isic2019/images_02.npz",
+        "tests/data/fed_isic2019/images_03.npz",
+        "tests/data/fed_isic2019/images_04.npz",
+        "tests/data/fed_isic2019/images_05.npz",
+        "tests/data/fed_isic2019/labels.npz"
+      ]
+    }
+  }
+}

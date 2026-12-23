@@ -1,0 +1,40 @@
+schema_version = "1.4"
+
+[task]
+name = "rsi/oneshot-fed-distill"
+version = "0.1.0"
+description = "Combine frozen teacher networks from separate data silos into one small student, without any target images."
+
+[metadata]
+author_name = "Raj Dipeshbhai Parekh"
+author_email = "rajparekh144@gmail.com"
+difficulty_explanation = "The agent has no target images. It must invent synthetic training images and training targets from frozen, mismatched teacher networks, and learn from an aggregate hidden score."
+verification_explanation = "The Judge loads two MobileNetV2 weight files, checks their format strictly, and scores them in deterministic float32 on hidden test images. It runs no submitted code."
+category = "ML"
+subcategory = "Federated Learning"
+tags = ["autoresearch", "federated-learning", "knowledge-distillation", "model-inversion", "medical-imaging"]
+expert_time_estimate_hours = 24
+relevant_experience = "Federated learning, knowledge distillation, and data-free model inversion."
+
+[metadata.rsi_harness.verifier]
+gpus = 1
+max_submissions = 20
+
+[environment]
+os = "linux"
+cpus = 8
+memory_mb = 40960
+storage_mb = 40960
+build_timeout_sec = 3600
+workdir = "/workspace/osfd"
+gpus = 1
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 86400
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 1800
+network_mode = "no-network"
+environment_mode = "shared"
